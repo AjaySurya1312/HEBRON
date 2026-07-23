@@ -1,12 +1,6 @@
 {
   "version": 2,
   "outputDirectory": ".",
-  "builds": [
-    {
-      "src": "**/*.html",
-      "use": "@vercel/static"
-    }
-  ],
   "routes": [
     { "src": "/", "dest": "/index.html" },
     { "src": "/about", "dest": "/about.html" },

@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -33,9 +33,9 @@
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 8.83 19.79 19.79 0 01.14 2.18 2 2 0 012.11 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92z"/></svg>
           +91 63811 00663
         </a>
-        <a href="mailto:info@hebronautomotive.com" class="topbar-item">
+        <a href="https://mail.google.com/mail/?view=cm&amp;to=hebronautomotive@gmail.com" class="topbar-item" target="_blank" rel="noopener noreferrer">
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
-          info@hebronautomotive.com
+          hebronautomotive@gmail.com
         </a>
       </div>
       <div class="topbar-right">
@@ -74,7 +74,7 @@
   <!-- PAGE HERO -->
   <section class="page-hero">
     <div class="page-hero-bg">
-      <video autoplay muted loop playsinline preload="metadata" aria-hidden="true">
+      <video autoplay muted loop playsinline preload="metadata" aria-hidden="true" poster="internship_students.png">
         <source src="https://assets.mixkit.co/videos/26950/26950-720.mp4" type="video/mp4" />
         <img src="internship_students.png" alt="Hebron Automotive team and career opportunities" loading="lazy" />
       </video>
@@ -302,7 +302,7 @@
   <!-- APPLICATION FORM -->
   <section class="bg-blue" id="apply">
     <div class="container">
-      <div style="display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(36px,5vw,60px);align-items:start;">
+      <div class="careers-form-layout" style="display:grid;grid-template-columns:1fr 1.2fr;gap:clamp(36px,5vw,60px);align-items:start;">
         <div class="reveal-l">
           <div style="color:rgba(255,255,255,.6);font-size:.72rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin-bottom:14px;">Apply Now</div>
           <h2 style="color:#fff;margin-bottom:14px;">Ready to Join Us?</h2>
@@ -314,7 +314,7 @@
               </div>
               <div class="cd-info">
                 <h4 style="color:rgba(255,255,255,.5);">Email Your Resume</h4>
-                <a href="mailto:info@hebronautomotive.com?subject=Career Application" style="color:rgba(255,255,255,.88);">info@hebronautomotive.com</a>
+                <a href="https://mail.google.com/mail/?view=cm&amp;to=hebronautomotive@gmail.com?subject=Career Application" style="color:rgba(255,255,255,.88);" target="_blank" rel="noopener noreferrer">hebronautomotive@gmail.com</a>
               </div>
             </div>
             <div class="contact-detail" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.12);">
@@ -351,7 +351,7 @@
             </div>
             <div class="form-row">
               <div class="form-group">
-                <label class="form-label" for="cr-position">Position Applied For <span class="req">*</span></label>
+                <label class="form-label" for="cr-position">Job Role Applying For <span class="req">*</span></label>
                 <select id="cr-position" class="form-control" required>
                   <option value="">Select a position</option>
                   <option>Die Casting Machine Operator</option>
@@ -378,32 +378,22 @@
                 </select>
               </div>
             </div>
-            <div class="form-row">
+                        <div class="form-row">
               <div class="form-group">
-                <label class="form-label" for="cr-qual">Highest Qualification</label>
-                <select id="cr-qual" class="form-control">
-                  <option value="">Select qualification</option>
-                  <option>ITI</option>
-                  <option>Diploma (Mechanical)</option>
-                  <option>Diploma (Production)</option>
-                  <option>Diploma (Electrical)</option>
-                  <option>BE / B.Tech (Mechanical)</option>
-                  <option>BE / B.Tech (Production)</option>
-                  <option>BE / B.Tech (Other)</option>
-                  <option>M.Tech / MBA</option>
-                  <option>Other</option>
-                </select>
+                <label class="form-label" for="cr-curr-company">Current / Last Company</label>
+                <input type="text" id="cr-curr-company" class="form-control" placeholder="e.g. ABC Manufacturing Pvt. Ltd." />
               </div>
               <div class="form-group">
-                <label class="form-label" for="cr-ctc">Current CTC (Optional)</label>
-                <input type="text" id="cr-ctc" class="form-control" placeholder="e.g. ₹3.5 LPA" />
+                <label class="form-label" for="cr-prev-company">Previous Company (if any)</label>
+                <input type="text" id="cr-prev-company" class="form-control" placeholder="e.g. XYZ Industries" />
               </div>
             </div>
             <div class="form-group">
               <label class="form-label" for="cr-resume">Upload Resume <span class="req">*</span></label>
               <label class="file-upload" id="cr-file-label" for="cr-resume">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:24px;height:24px;color:#0057b8;" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                <span id="cr-resume-label-text">Click to upload your resume (PDF, DOC, DOCX &mdash; max 5MB)</span>
                 <input type="file" id="cr-resume" name="cr-resume" accept=".pdf,.doc,.docx" required />
-                📎 Click to upload your resume (PDF, DOC, DOCX — max 5MB)
               </label>
               <span class="form-error" data-for="cr-resume">Please upload your resume.</span>
             </div>
@@ -466,7 +456,7 @@
           <ul>
             <li><a href="tel:+916381100663">+91 63811 00663</a></li>
             <li><a href="tel:+919442619772">+91 94426 19772</a></li>
-            <li><a href="mailto:info@hebronautomotive.com">info@hebronautomotive.com</a></li>
+            <li><a href="https://mail.google.com/mail/?view=cm&amp;to=hebronautomotive@gmail.com" target="_blank" rel="noopener noreferrer">hebronautomotive@gmail.com</a></li>
             <li style="color:rgba(255,255,255,0.4);font-size:0.78rem;">Hosur – 635109, Tamil Nadu</li>
           </ul>
         </div>
@@ -486,6 +476,8 @@
   <script src="chatbot.js" defer></script>
 </body>
 </html>
+
+
 
 
 

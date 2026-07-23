@@ -1,4 +1,4 @@
-﻿/* ================================================================
+/* ================================================================
    HEBRON AUTOMOTIVE — Navigation & Interactions v2
    Fullscreen overlay menu, loader, page transitions, favicon
    ================================================================ */
@@ -82,7 +82,7 @@
         <div class="menu-footer">
           <div class="menu-contact-links">
             <a href="tel:+916381100663">+91 63811 00663</a>
-            <a href="mailto:info@hebronautomotive.com">info@hebronautomotive.com</a>
+            <a href="https://mail.google.com/mail/?view=cm&amp;to=hebronautomotive@gmail.com" target="_blank" rel="noopener noreferrer">hebronautomotive@gmail.com</a>
             <a href="https://wa.me/919442619772" target="_blank" rel="noopener">WhatsApp</a>
           </div>
           <div class="menu-cert-badges">
@@ -121,6 +121,7 @@
     c.id = 'favicon-canvas';
     c.width = 64;
     c.height = 64;
+    c.style.display = 'none';
     return c;
   }
 
@@ -251,14 +252,17 @@
     const canvas = document.getElementById('favicon-canvas');
     if (!canvas) return;
     const ctx = canvas.getContext('2d');
-    const link = document.querySelector("link[rel~='icon']") || (() => {
-      const l = document.createElement('link');
-      l.rel = 'icon'; l.type = 'image/png';
-      document.head.appendChild(l); return l;
-    })();
+    // Remove all existing icon elements to prevent mimetype and caching conflicts
+    const existingIcons = document.querySelectorAll("link[rel~='icon']");
+    existingIcons.forEach(el => el.parentNode.removeChild(el));
+
+    // Create a new clean link element for our dynamic png favicon
+    const link = document.createElement('link');
+    link.rel = 'icon';
+    link.type = 'image/png';
+    document.head.appendChild(link);
 
     const logoImg = new Image();
-    logoImg.src = 'hebron_logo.jpg';
     logoImg.onload = function () {
       let frame = 0;
       function draw() {
@@ -278,14 +282,14 @@
         ctx.drawImage(logoImg, 1, 1, 62, 62);
         ctx.restore();
 
-        // Continuous diagonal shine sweep (repeats every 180 frames ~3s)
-        const phase = (frame % 180) / 180;
+        // Polished diagonal shine sweep (repeats every 120 frames ~2s)
+        const phase = (frame % 120) / 120;
         const shineX = -64 + phase * 192;
         const grad = ctx.createLinearGradient(shineX, 0, shineX + 48, 64);
         grad.addColorStop(0,   'rgba(255,255,255,0)');
-        grad.addColorStop(0.4, 'rgba(255,255,255,0)');
-        grad.addColorStop(0.5, 'rgba(255,255,255,0.45)');
-        grad.addColorStop(0.6, 'rgba(255,255,255,0)');
+        grad.addColorStop(0.3, 'rgba(255,255,255,0)');
+        grad.addColorStop(0.5, 'rgba(255,255,255,0.65)');
+        grad.addColorStop(0.7, 'rgba(255,255,255,0)');
         grad.addColorStop(1,   'rgba(255,255,255,0)');
         ctx.save();
         ctx.beginPath();
@@ -299,18 +303,36 @@
         ctx.beginPath();
         ctx.arc(32, 32, 31, 0, Math.PI * 2);
         ctx.strokeStyle = 'rgba(0,87,184,0.35)';
-        ctx.lineWidth = 2;
+        ctx.lineWidth = 1.5;
         ctx.stroke();
 
-        // Pulsing glow ring
+        // Neon color-cycling pulsing glow ring
         const glow = Math.sin((frame % 90) / 90 * Math.PI);
         if (glow > 0.05) {
+          const hue = (frame * 2.5) % 360;
           ctx.beginPath();
           ctx.arc(32, 32, 31, 0, Math.PI * 2);
-          ctx.strokeStyle = `rgba(0,130,255,${glow * 0.4})`;
-          ctx.lineWidth = 3;
+          ctx.strokeStyle = `hsla(${hue}, 100%, 65%, ${glow * 0.55})`;
+          ctx.lineWidth = 2.5;
           ctx.stroke();
         }
+
+        // Orbiting light spark along the edge
+        const angle = (frame * 2.5 * Math.PI) / 180;
+        const sparkX = 32 + 30.5 * Math.cos(angle);
+        const sparkY = 32 + 30.5 * Math.sin(angle);
+
+        // Spark cyan glow
+        ctx.beginPath();
+        ctx.arc(sparkX, sparkY, 5, 0, Math.PI * 2);
+        ctx.fillStyle = 'rgba(0, 220, 255, 0.7)';
+        ctx.fill();
+
+        // Spark core white dot
+        ctx.beginPath();
+        ctx.arc(sparkX, sparkY, 2, 0, Math.PI * 2);
+        ctx.fillStyle = '#ffffff';
+        ctx.fill();
 
         if (link) link.href = canvas.toDataURL('image/png');
         frame++;
@@ -327,6 +349,7 @@
       ctx.fillText('H', 32, 34);
       if (link) link.href = canvas.toDataURL('image/png');
     };
+    logoImg.src = 'hebron_logo.jpg';
   }
 
   window.addEventListener('load', animateFavicon);
@@ -562,7 +585,7 @@
       const body = [name && `Name: ${name}`, company && `Company: ${company}`,
         email && `Email: ${email}`, phone && `Phone: ${phone}`, '', message
       ].filter(Boolean).join('\n');
-      window.location.href = `mailto:info@hebronautomotive.com?subject=[Hebron Inquiry] ${subject}&body=${encodeURIComponent(body)}`;
+      window.location.href = `https://mail.google.com/mail/?view=cm&amp;to=hebronautomotive@gmail.com?subject=[Hebron Inquiry] ${subject}&body=${encodeURIComponent(body)}`;
       cf.style.display = 'none';
       const suc = document.getElementById('contact-success');
       if (suc) suc.classList.add('show');
@@ -612,7 +635,34 @@
       if (suc) suc.classList.add('show');
     });
   }
+  /* ── ENHANCE NAVBAR LOGO WITH TAB-LIKE EFFECTS ──────────────── */
+  function enhanceNavbarLogo() {
+    const navLogos = document.querySelectorAll('.nav-logo');
+    navLogos.forEach(navLogo => {
+      const img = navLogo.querySelector('.nav-logo-img');
+      if (!img || navLogo.querySelector('.nav-logo-img-container')) return;
+
+      const container = document.createElement('div');
+      container.className = 'nav-logo-img-container';
+      
+      img.parentNode.insertBefore(container, img);
+      container.appendChild(img);
+
+      const shine = document.createElement('div');
+      shine.className = 'nav-logo-shine';
+      container.appendChild(shine);
+
+      const spark = document.createElement('div');
+      spark.className = 'nav-logo-spark';
+      container.appendChild(spark);
+    });
+  }
+
+  // Run on load
+  enhanceNavbarLogo();
 
 })();
+
+
 
 

@@ -41,17 +41,17 @@
     {
       id: 'contact',
       keywords: ['contact', 'phone', 'email', 'address', 'location', 'reach', 'call', 'hosur', 'where are you', 'visit', 'office'],
-      response: `📍 No. 3/250, Bharathiyar Nagar, Avalapalli Road\n   Hosur – 635109, Krishnagiri Dist., Tamil Nadu\n\n📞 +91 63811 00663 (Main)\n📞 +91 94426 19772 (MD: Mr. N. Kumar)\n📧 info@hebronautomotive.com\n\n🕐 Mon–Fri: 8:30 AM – 5:30 PM\n🕐 Saturday: 8:30 AM – 1:30 PM`
+      response: `📍 No. 3/250, Bharathiyar Nagar, Avalapalli Road\n   Hosur – 635109, Krishnagiri Dist., Tamil Nadu\n\n📞 +91 63811 00663 (Main)\n📞 +91 94426 19772 (MD: Mr. N. Kumar)\n📧 hebronautomotive@gmail.com\n\n🕐 Mon–Fri: 8:30 AM – 5:30 PM\n🕐 Saturday: 8:30 AM – 1:30 PM`
     },
     {
       id: 'internship',
       keywords: ['intern', 'internship', 'student', 'training', 'college', 'apply internship', 'engineering student', 'diploma', 'project', 'industrial training'],
-      response: `We welcome engineering interns! 🎓\n\nDepartments open:\n• Production & Die Casting\n• CNC / VMC Operations\n• Quality & Inspection\n• Design & Engineering\n• Maintenance\n• Administration\n\nDuration: 1–6 months\nEligibility: BE / Diploma Engineering students\nStipend: Performance-based\nCertificate: Issued on completion\n\nApply on our Internship page or email info@hebronautomotive.com`
+      response: `We welcome engineering interns! 🎓\n\nDepartments open:\n• Production & Die Casting\n• CNC / VMC Operations\n• Quality & Inspection\n• Design & Engineering\n• Maintenance\n• Administration\n\nDuration: 1–6 months\nEligibility: BE / Diploma Engineering students\nStipend: Performance-based\nCertificate: Issued on completion\n\nApply on our Internship page or email hebronautomotive@gmail.com`
     },
     {
       id: 'careers',
       keywords: ['job', 'career', 'vacancy', 'hiring', 'recruitment', 'work at', 'join hebron', 'employment', 'opening', 'apply job'],
-      response: `We're growing! Current hiring areas:\n\n• Production Operators (Die Casting)\n• CNC / VMC Machinists\n• Quality Engineers\n• Tool Room Technicians\n• Maintenance Engineers\n• Supervisors\n\nSend your resume to info@hebronautomotive.com or visit our Careers page. Fresh graduates and experienced professionals both welcome.`
+      response: `We're growing! Current hiring areas:\n\n• Production Operators (Die Casting)\n• CNC / VMC Machinists\n• Quality Engineers\n• Tool Room Technicians\n• Maintenance Engineers\n• Supervisors\n\nSend your resume to hebronautomotive@gmail.com or visit our Careers page. Fresh graduates and experienced professionals both welcome.`
     },
     {
       id: 'capacity',
@@ -66,7 +66,7 @@
     {
       id: 'quote',
       keywords: ['quote', 'price', 'cost', 'enquiry', 'inquiry', 'how much', 'rate', 'rfq', 'request'],
-      response: `To get a manufacturing quote:\n\n1. Visit our Contact page and fill the inquiry form\n2. Email: info@hebronautomotive.com\n3. WhatsApp: +91 94426 19772\n4. Call: +91 63811 00663\n\nPlease share your component drawing, material spec, quantity, and required tolerance. We respond within 24 hours! 🚀`
+      response: `To get a manufacturing quote:\n\n1. Visit our Contact page and fill the inquiry form\n2. Email: hebronautomotive@gmail.com\n3. WhatsApp: +91 94426 19772\n4. Call: +91 63811 00663\n\nPlease share your component drawing, material spec, quantity, and required tolerance. We respond within 24 hours! 🚀`
     },
 
     /* ── AUTOMOTIVE MANUFACTURING — GENERAL ───────────────── */
@@ -233,7 +233,7 @@
     {
       id: 'salary',
       keywords: ['salary', 'stipend', 'pay', 'compensation', 'fresher salary', 'engineer salary'],
-      response: `I can share general guidance:\n\n💼 Fresher Engineer (BE/B.Tech) in manufacturing: ₹2.5–4.5 LPA depending on company and location.\n💼 Diploma Engineer: ₹1.5–3 LPA.\n💼 Experienced CNC Operator: ₹3–6 LPA.\n💼 Quality Engineer (IATF experience): ₹4–7 LPA.\n\nFor Hebron-specific openings and compensation, please contact:\n📧 info@hebronautomotive.com\n📞 +91 63811 00663`
+      response: `I can share general guidance:\n\n💼 Fresher Engineer (BE/B.Tech) in manufacturing: ₹2.5–4.5 LPA depending on company and location.\n💼 Diploma Engineer: ₹1.5–3 LPA.\n💼 Experienced CNC Operator: ₹3–6 LPA.\n💼 Quality Engineer (IATF experience): ₹4–7 LPA.\n\nFor Hebron-specific openings and compensation, please contact:\n📧 hebronautomotive@gmail.com\n📞 +91 63811 00663`
     },
     {
       id: 'greeting',
@@ -243,7 +243,7 @@
     {
       id: 'thanks',
       keywords: ['thank', 'thanks', 'thank you', 'thx', 'great', 'awesome', 'helpful', 'nice', 'perfect', 'good'],
-      response: `You're welcome! 😊 Happy to help.\n\nFeel free to ask anything else about Hebron Automotive or automotive manufacturing. You can also reach us directly at:\n📞 +91 63811 00663\n📧 info@hebronautomotive.com`
+      response: `You're welcome! 😊 Happy to help.\n\nFeel free to ask anything else about Hebron Automotive or automotive manufacturing. You can also reach us directly at:\n📞 +91 63811 00663\n📧 hebronautomotive@gmail.com`
     },
     {
       id: 'whatsapp',
@@ -260,7 +260,7 @@
     {
       id: 'default',
       keywords: [],
-      response: `I'm not sure about that specific question. Here are things I can help with:\n\n🏭 Hebron company info & capabilities\n🔩 Die casting, CNC machining, powder coating\n📋 Quality certifications (IATF, ISO)\n👥 Clients, internships, careers\n⚙ Automotive manufacturing knowledge\n\nOr reach us at 📞 +91 63811 00663 or 📧 info@hebronautomotive.com`
+      response: `I'm not sure about that specific question. Here are things I can help with:\n\n🏭 Hebron company info & capabilities\n🔩 Die casting, CNC machining, powder coating\n📋 Quality certifications (IATF, ISO)\n👥 Clients, internships, careers\n⚙ Automotive manufacturing knowledge\n\nOr reach us at 📞 +91 63811 00663 or 📧 hebronautomotive@gmail.com`
     }
   ];
 
@@ -457,3 +457,4 @@
   document.addEventListener('keydown', e => { if (e.key === 'Escape' && isOpen) closeChat(); });
 
 })();
+

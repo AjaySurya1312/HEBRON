@@ -287,7 +287,8 @@
         message
       ].filter(Boolean).join('\n');
 
-      window.location.href = `mailto:info@hebronautomotive.com?subject=[Hebron Inquiry] ${subject}&body=${encodeURIComponent(body)}`;
+      const gmailUrl = `https://mail.google.com/mail/?view=cm&to=hebronautomotive@gmail.com&su=${encodeURIComponent('[Hebron Inquiry] ' + subject)}&body=${encodeURIComponent(body)}`;
+      window.open(gmailUrl, '_blank');
 
       // Show success
       contactForm.style.display = 'none';
